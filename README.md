@@ -104,7 +104,7 @@ A curated list of sandboxes for running AI agents and AI-generated code in isola
 
 - [OpenSandbox](https://open-sandbox.ai): Alibaba's platform, with SDKs for Python, Java, TypeScript, C# and Go.
 - [Kubernetes Agent Sandbox](https://agent-sandbox.sigs.k8s.io): A SIG project you self-host, not a hosted service.
-- [Tencent CubeSandbox](https://github.com/TencentCloud/CubeSandbox): Compatible with the E2B SDK, with sandboxes created in under 60 ms.
+- [Tencent CubeSandbox](https://cubesandbox.com): Compatible with the E2B SDK, with sandboxes created in under 60 ms.
 - [CubePod](https://cubepod.dev): Kubernetes-native microVMs, E2B-compatible.
 - [boxfork](https://boxfork.dev): Open-source service on gVisor, not a VM. Runs on your own Linux machine, with fork and GPU support.
 - [mitos](https://mitos.run): Forkable Firecracker microVMs on Kubernetes.
