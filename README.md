@@ -33,7 +33,7 @@ Hosted, pay-as-you-go sandbox services built specifically for AI agents:
 - [Blaxel](https://blaxel.ai): Sandboxes resume from standby in under 25 ms and scale to zero after a few seconds idle. Acquired by Baseten.
 - [CodeSandbox](https://codesandbox.io): VM snapshots from a long-running product. Now owned by Together.
 - [Superserve](https://www.superserve.ai): Durable Firecracker microVMs that pause indefinitely and resume instantly.
-- [Runloop](https://runloop.ai): Micro-VM devboxes on a custom bare-metal hypervisor, booting in under two seconds from cached blueprints. Built-in benchmarks such as SWE-bench.
+- [Runloop](https://runloop.ai): Micro-VM devboxes on a custom bare-metal hypervisor, booting in under two seconds from cached blueprints. Built-in benchmarks such as SWE-bench. GPU blueprints available.
 - [Tangle](https://tangle.tools/services/sandbox): Docker containers by default, with Firecracker or hardware TEEs as options.
 - [Freestyle](https://freestyle.sh): Micro-VMs on its own Rust KVM hypervisor. Can clone a running VM's memory without pausing it.
 - [Upstash Box](https://upstash.com/box): Agent sandbox from Upstash. Not the same product as Boat, formerly Box by Ascii.
@@ -76,8 +76,9 @@ General-purpose app and deployment platforms that have added sandbox features fo
 - [Deno Sandbox](https://deno.com/sandbox): Firecracker microVMs on Deno Deploy, which is being sunset in April 2027.
 - [Namespace](https://namespace.so/compute/sandbox): Linux devboxes expose /dev/kvm for nested virtualization. macOS on Apple Silicon, and Windows in early access.
 - [Archil](https://archil.com): Durable shared disks for agents, with sandboxes that run against them.
-- [Northflank](https://northflank.com): Kata Containers with Cloud Hypervisor, with Firecracker and gVisor chosen per workload. Runs next to your APIs and databases.
+- [Northflank](https://northflank.com): Kata Containers with Cloud Hypervisor, with Firecracker and gVisor chosen per workload. Runs next to your APIs and databases. GPU sandboxes also available.
 - [Koyeb](https://koyeb.com/docs/sandboxes): Public-preview sandboxes for both CPU and GPU workloads. Auto-deleted a maximum of 24 hours after creation.
+- [Telnyx GPU Sandbox](https://telnyx.com/products/gpu-sandbox): Rents a whole GPU node for a container image, billed per second. Invite-only preview.
 - [Buddy Sandboxes](https://buddy.works/docs/sandboxes): From the Buddy.works CI platform, with a TypeScript SDK and MCP server.
 - [Together Code Sandbox](https://docs.together.ai/docs/together-code-sandbox): Successor SDK to CodeSandbox, which Together owns.
 - [Depot Sandboxes](https://depot.dev/docs/api/sandbox-sdk-reference): Linux-only sandboxes on Depot's CI compute. Private beta.
