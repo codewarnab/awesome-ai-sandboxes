@@ -8,6 +8,8 @@ A curated list of sandboxes for running AI agents and AI-generated code in isola
 - [App platforms with sandboxes](#app-platforms-with-sandboxes)
 - [Hyperscalers](#hyperscalers)
 - [Persistent VMs for agents](#persistent-vms-for-agents)
+- [WASM and isolate sandboxes](#wasm-and-isolate-sandboxes)
+- [Browser-use sandboxes](#browser-use-sandboxes)
 - [Mobile OS sandboxes](#mobile-os-sandboxes)
 - [Self-hosted](#self-hosted)
 - [Local-first](#local-first)
@@ -55,6 +57,9 @@ Hosted, pay-as-you-go sandbox services built specifically for AI agents:
 - [Prized](https://prized.dev): Cloud boxes and sandboxes that pause, resume and fork, billed per second.
 - [getrollouts.dev](https://getrollouts.dev): E2B-compatible, so it uses E2B's SDKs. Swiss-hosted.
 - [LumiCage](https://lumicage.dev): E2B-compatible, with an MCP server.
+- [Baseten Sandboxes](https://docs.baseten.co): Stateful, pause/resumable microVMs built on Blaxel's technology after Baseten's acquisition of Blaxel.
+- [LangSmith Sandboxes](https://docs.langchain.com/langsmith/sandboxes): Snapshot-and-fork sandboxes tied to the LangSmith platform and Deep Agents SDK. Private preview.
+- [Bunny Sandbox](https://bunny.net/magic-containers/sandbox): Disposable gVisor sandboxes from Bunny's Magic Containers, with an agent pre-installed.
 
 ## App platforms with sandboxes
 
@@ -98,6 +103,26 @@ Long-lived virtual machines that stick around between sessions:
 - [exe.dev](https://exe.dev): Cloud Hypervisor VMs that take about two seconds to create. Driven over SSH or HTTPS.
 - [machine0](https://machine0.io): Persistent CPU and GPU VMs driven from a CLI, MCP or OpenAPI.
 
+## WASM and isolate sandboxes
+
+Sandboxes that isolate with WebAssembly or a JS engine's isolate primitive, rather than a VM or container boundary:
+
+- [Cloudflare Dynamic Workers](https://developers.cloudflare.com/dynamic-workers): Runs AI-generated code in V8 isolates, the same primitive behind Cloudflare Workers. Millisecond startup, discarded after each execution.
+- [unkernel](https://github.com/pithings/unkernel): A real Linux kernel compiled to WebAssembly. The unkernel-sandbox project wraps it in an OpenSandbox-compatible API for agents, with sub-200ms cold starts.
+
+## Browser-use sandboxes
+
+Isolated, agent-controllable browser sessions, for web automation and testing rather than general code execution:
+
+- [Browserbase](https://browserbase.com): The broadest feature set among dedicated cloud-browser vendors, with session recording and stealth tooling.
+- [Steel](https://steel.dev): Managed cloud browsers that also ship as the open-source Steel Browser, so you can self-host the same stack later.
+- [Hyperbrowser](https://www.hyperbrowser.ai): Cloud browser sessions billed from a single credit balance shared across its other products.
+- [Anchor Browser](https://anchorbrowser.io): Cloud browser sessions at one of the lower per-session rates in the category.
+- [Kernel](https://kernel.sh): Headless cloud browser sessions, billed only for active time.
+- [Firecrawl Browser Sandbox](https://docs.firecrawl.dev/features/browser): An isolated, fully managed container per agent session, pre-loaded with Playwright.
+- [Telnyx Agent Browser](https://telnyx.com/products/agent-browser): Each session is an isolated Kubernetes pod behind a fail-closed egress proxy with a per-session domain allowlist.
+- [Cloudflare Kitesurf](https://blog.cloudflare.com/kitesurf/): A stateless agent-first browser that runs entirely in V8 isolates on Cloudflare Workers.
+
 ## Mobile OS sandboxes
 
 Cloud Android and iOS devices or simulators that agents can read and control:
@@ -123,6 +148,7 @@ Open-source sandbox platforms you run and operate yourself:
 - [PandaStack](https://pandastack-docs.pages.dev): Open-source Firecracker microVMs. The hosted cloud is still coming soon.
 - [Qbox](https://qbox.sh): A self-hosted Firecracker platform whose Python SDK mirrors E2B's shape.
 - [PillDrops](https://pilldrops.com): Self-hostable KVM microVM code-execution API.
+- [nono](https://github.com/lukehinds/nono): Kernel-enforced capability sandboxing with Landlock on Linux and Seatbelt on macOS, no containers or VMs required.
 
 ## Local-first
 
