@@ -6,8 +6,10 @@ A curated list of sandboxes for running AI agents and AI-generated code in isola
 
 - [Managed sandbox platforms](#managed-sandbox-platforms)
 - [App platforms with sandboxes](#app-platforms-with-sandboxes)
+- [WASM and isolate sandboxes](#wasm-and-isolate-sandboxes)
 - [Hyperscalers](#hyperscalers)
 - [Persistent VMs for agents](#persistent-vms-for-agents)
+- [Browser-use sandboxes](#browser-use-sandboxes)
 - [Mobile OS sandboxes](#mobile-os-sandboxes)
 - [Self-hosted](#self-hosted)
 - [Local-first](#local-first)
@@ -55,6 +57,9 @@ Hosted, pay-as-you-go sandbox services built specifically for AI agents:
 - [Prized](https://prized.dev): Cloud boxes and sandboxes that pause, resume and fork, billed per second.
 - [getrollouts.dev](https://getrollouts.dev): E2B-compatible, so it uses E2B's SDKs. Swiss-hosted.
 - [LumiCage](https://lumicage.dev): E2B-compatible, with an MCP server.
+- [Baseten Sandboxes](https://docs.baseten.co): Stateful, pause/resumable microVMs built on Blaxel's technology after Baseten's acquisition of Blaxel.
+- [LangSmith Sandboxes](https://docs.langchain.com/langsmith/sandboxes): Snapshot-and-fork sandboxes tied to the LangSmith platform and Deep Agents SDK. Private preview.
+- [Bunny Sandbox](https://bunny.net/magic-containers/sandbox): Disposable gVisor sandboxes from Bunny's Magic Containers, with an agent pre-installed.
 
 ## App platforms with sandboxes
 
@@ -75,6 +80,13 @@ General-purpose app and deployment platforms that have added sandbox features fo
 - [DigitalOcean Managed Agents](https://docs.digitalocean.com/products/managed-agents/): One microVM per agent, with a coding sandbox and Chromium. Public preview.
 - [DigitalOcean MicroVMs](https://docs.digitalocean.com/products/microvms/how-to/run-commands/): Isolated VMs that pause when idle and resume where they left off. Public preview.
 - [Heroku code execution sandboxes](https://www.heroku.com/blog/code-execution-sandbox-for-agents-on-heroku/): One-off dynos exposed as a tool in the agents API.
+
+## WASM and isolate sandboxes
+
+Sandboxes that isolate with WebAssembly or a JS engine's isolate primitive, rather than a VM or container boundary:
+
+- [Cloudflare Dynamic Workers](https://developers.cloudflare.com/dynamic-workers): Runs AI-generated code in V8 isolates, the same primitive behind Cloudflare Workers. Millisecond startup, discarded after each execution.
+- [unkernel](https://github.com/pithings/unkernel): A real Linux kernel compiled to WebAssembly. The unkernel-sandbox project wraps it in an OpenSandbox-compatible API for agents, with sub-200ms cold starts.
 
 ## Hyperscalers
 
@@ -98,11 +110,24 @@ Long-lived virtual machines that stick around between sessions:
 - [exe.dev](https://exe.dev): Cloud Hypervisor VMs that take about two seconds to create. Driven over SSH or HTTPS.
 - [machine0](https://machine0.io): Persistent CPU and GPU VMs driven from a CLI, MCP or OpenAPI.
 
+## Browser-use sandboxes
+
+Isolated, agent-controllable browser sessions, for web automation and testing rather than general code execution:
+
+- [Browserbase](https://browserbase.com): The broadest feature set among dedicated cloud-browser vendors, with session recording and stealth tooling.
+- [Steel](https://steel.dev): Managed cloud browsers that also ship as the open-source Steel Browser, so you can self-host the same stack later.
+- [Hyperbrowser](https://www.hyperbrowser.ai): Cloud browser sessions billed from a single credit balance shared across its other products.
+- [Anchor Browser](https://anchorbrowser.io): Cloud browser sessions at one of the lower per-session rates in the category.
+- [Kernel](https://kernel.sh): Headless cloud browser sessions, billed only for active time.
+- [Firecrawl Browser Sandbox](https://docs.firecrawl.dev/features/browser): An isolated, fully managed container per agent session, pre-loaded with Playwright.
+- [Telnyx Agent Browser](https://telnyx.com/products/agent-browser): Each session is an isolated Kubernetes pod behind a fail-closed egress proxy with a per-session domain allowlist.
+- [Cloudflare Kitesurf](https://blog.cloudflare.com/kitesurf/): A stateless agent-first browser that runs entirely in V8 isolates on Cloudflare Workers.
+
 ## Mobile OS sandboxes
 
 Cloud Android and iOS devices or simulators that agents can read and control:
 
-- [Mobilebox](https://dev.to/mobilebox/what-is-a-mobile-sandbox-for-ai-agents-2ab3): Cloud Android phones and iPhones that agents read and control over a REST API or MCP server.
+- [Mobilebox](https://mobilebox.dev/): Cloud Android phones and iPhones that agents read and control over a REST API or MCP server.
 - [Limrun](https://lim.run): Cloud sandboxes with remote Xcode plus iOS and Android simulators, for coding agents that build and iterate on mobile apps.
 - [Mobilerun](https://mobilerun.ai): Open-source framework for controlling Android and iOS devices with LLM agents. Also offered as a hosted cloud version.
 - [GBOX](https://gbox.ai): Agent-operable Android environments for app development, testing and mobile automation.
@@ -123,6 +148,7 @@ Open-source sandbox platforms you run and operate yourself:
 - [PandaStack](https://pandastack-docs.pages.dev): Open-source Firecracker microVMs. The hosted cloud is still coming soon.
 - [Qbox](https://qbox.sh): A self-hosted Firecracker platform whose Python SDK mirrors E2B's shape.
 - [PillDrops](https://pilldrops.com): Self-hostable KVM microVM code-execution API.
+- [nono](https://github.com/lukehinds/nono): Kernel-enforced capability sandboxing with Landlock on Linux and Seatbelt on macOS, no containers or VMs required.
 
 ## Local-first
 
