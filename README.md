@@ -6,9 +6,9 @@ A curated list of sandboxes for running AI agents and AI-generated code in isola
 
 - [Managed sandbox platforms](#managed-sandbox-platforms)
 - [App platforms with sandboxes](#app-platforms-with-sandboxes)
+- [WASM and isolate sandboxes](#wasm-and-isolate-sandboxes)
 - [Hyperscalers](#hyperscalers)
 - [Persistent VMs for agents](#persistent-vms-for-agents)
-- [WASM and isolate sandboxes](#wasm-and-isolate-sandboxes)
 - [Browser-use sandboxes](#browser-use-sandboxes)
 - [Mobile OS sandboxes](#mobile-os-sandboxes)
 - [Self-hosted](#self-hosted)
@@ -81,6 +81,13 @@ General-purpose app and deployment platforms that have added sandbox features fo
 - [DigitalOcean MicroVMs](https://docs.digitalocean.com/products/microvms/how-to/run-commands/): Isolated VMs that pause when idle and resume where they left off. Public preview.
 - [Heroku code execution sandboxes](https://www.heroku.com/blog/code-execution-sandbox-for-agents-on-heroku/): One-off dynos exposed as a tool in the agents API.
 
+## WASM and isolate sandboxes
+
+Sandboxes that isolate with WebAssembly or a JS engine's isolate primitive, rather than a VM or container boundary:
+
+- [Cloudflare Dynamic Workers](https://developers.cloudflare.com/dynamic-workers): Runs AI-generated code in V8 isolates, the same primitive behind Cloudflare Workers. Millisecond startup, discarded after each execution.
+- [unkernel](https://github.com/pithings/unkernel): A real Linux kernel compiled to WebAssembly. The unkernel-sandbox project wraps it in an OpenSandbox-compatible API for agents, with sub-200ms cold starts.
+
 ## Hyperscalers
 
 Sandbox offerings from the major cloud providers:
@@ -102,13 +109,6 @@ Long-lived virtual machines that stick around between sessions:
 - [Heaven](https://heaven.dev): One persistent Linux VM per agent, driven by CLI, API, SSH or MCP.
 - [exe.dev](https://exe.dev): Cloud Hypervisor VMs that take about two seconds to create. Driven over SSH or HTTPS.
 - [machine0](https://machine0.io): Persistent CPU and GPU VMs driven from a CLI, MCP or OpenAPI.
-
-## WASM and isolate sandboxes
-
-Sandboxes that isolate with WebAssembly or a JS engine's isolate primitive, rather than a VM or container boundary:
-
-- [Cloudflare Dynamic Workers](https://developers.cloudflare.com/dynamic-workers): Runs AI-generated code in V8 isolates, the same primitive behind Cloudflare Workers. Millisecond startup, discarded after each execution.
-- [unkernel](https://github.com/pithings/unkernel): A real Linux kernel compiled to WebAssembly. The unkernel-sandbox project wraps it in an OpenSandbox-compatible API for agents, with sub-200ms cold starts.
 
 ## Browser-use sandboxes
 
