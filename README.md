@@ -102,7 +102,7 @@ Long-lived virtual machines that stick around between sessions:
 
 Cloud Android and iOS devices or simulators that agents can read and control:
 
-- [Mobilebox](https://dev.to/mobilebox/what-is-a-mobile-sandbox-for-ai-agents-2ab3): Cloud Android phones and iPhones that agents read and control over a REST API or MCP server.
+- [Mobilebox](https://mobilebox.dev/): Cloud Android phones and iPhones that agents read and control over a REST API or MCP server.
 - [Limrun](https://lim.run): Cloud sandboxes with remote Xcode plus iOS and Android simulators, for coding agents that build and iterate on mobile apps.
 - [Mobilerun](https://mobilerun.ai): Open-source framework for controlling Android and iOS devices with LLM agents. Also offered as a hosted cloud version.
 - [GBOX](https://gbox.ai): Agent-operable Android environments for app development, testing and mobile automation.
