@@ -8,6 +8,7 @@ A curated list of sandboxes for running AI agents and AI-generated code in isola
 - [App platforms with sandboxes](#app-platforms-with-sandboxes)
 - [Hyperscalers](#hyperscalers)
 - [Persistent VMs for agents](#persistent-vms-for-agents)
+- [Mobile OS sandboxes](#mobile-os-sandboxes)
 - [Self-hosted](#self-hosted)
 - [Local-first](#local-first)
   
@@ -89,11 +90,21 @@ A curated list of sandboxes for running AI agents and AI-generated code in isola
 - [exe.dev](https://exe.dev): Cloud Hypervisor VMs that take about two seconds to create. Driven over SSH or HTTPS.
 - [machine0](https://machine0.io): Persistent CPU and GPU VMs driven from a CLI, MCP or OpenAPI.
 
+## Mobile OS sandboxes
+
+- [Mobilebox](https://dev.to/mobilebox/what-is-a-mobile-sandbox-for-ai-agents-2ab3): Cloud Android phones and iPhones that agents read and control over a REST API or MCP server.
+- [Limrun](https://lim.run): Cloud sandboxes with remote Xcode plus iOS and Android simulators, for coding agents that build and iterate on mobile apps.
+- [Mobilerun](https://mobilerun.ai): Open-source framework for controlling Android and iOS devices with LLM agents. Also offered as a hosted cloud version.
+- [GBOX](https://gbox.ai): Agent-operable Android environments for app development, testing and mobile automation.
+- [Argent Cloud](https://argent.swmansion.com/cloud/): Dedicated Apple hardware with ready-to-use iOS simulators for agents, from Software Mansion's open-source Argent toolkit.
+- [Alibaba Cloud Phone (AgentBay)](https://www.alibabacloud.com/help/ecp/what-is-cloud-phone-mobile-use-agent): Remote Android instances with an agent layer (MobileClaw) running each task in its own isolated cloud container.
+- [Google Developer Device Platform](https://cloud.google.com/products/developer-device-platform): On-demand access to real physical Android devices and virtual emulators, pay-per-minute, with an agent skill for Claude Code, Antigravity and ChatGPT.
+
 ## Self-hosted
 
 - [OpenSandbox](https://open-sandbox.ai): Alibaba's platform, with SDKs for Python, Java, TypeScript, C# and Go.
 - [Kubernetes Agent Sandbox](https://agent-sandbox.sigs.k8s.io): A SIG project you self-host, not a hosted service.
-- [Tencent CubeSandbox](https://github.com/TencentCloud/CubeSandbox): Compatible with the E2B SDK, with sandboxes created in under 60 ms.
+- [Tencent CubeSandbox](https://cubesandbox.com): Compatible with the E2B SDK, with sandboxes created in under 60 ms.
 - [CubePod](https://cubepod.dev): Kubernetes-native microVMs, E2B-compatible.
 - [boxfork](https://boxfork.dev): Open-source service on gVisor, not a VM. Runs on your own Linux machine, with fork and GPU support.
 - [mitos](https://mitos.run): Forkable Firecracker microVMs on Kubernetes.
@@ -114,3 +125,4 @@ A curated list of sandboxes for running AI agents and AI-generated code in isola
 - [Mudroom](https://github.com/Kernel-Hunter/mudroom): Micro-VM on Mac, containers on Linux and Windows.
 - [bashkit4j](https://github.com/tersePrompts/bashkit4j): Sandboxed bash in the JVM, with no real processes or host access.
 - [kosa8](https://kosa8.com): Local microVMs on macOS, Linux and Windows, or kosa8 Cloud.
+- [VibeBox](https://vibebox.robcholz.com/): Per-project Linux microVM for coding agents on Apple Silicon Macs, with allowlisted mounts.
