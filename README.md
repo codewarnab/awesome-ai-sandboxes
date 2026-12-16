@@ -18,16 +18,17 @@ A curated list of sandboxes for running AI agents and AI-generated code in isola
 
 Hosted, pay-as-you-go sandbox services built specifically for AI agents:
 
-- [B3IQ](https://b3iq.org/platform/sandboxes): Isolated Linux microVMs with snapshots, forking, egress Vault secret injection, remote MCP, and TypeScript/Python SDKs.
 - [Daytona](https://daytona.io): Linux containers by default, plus Linux VMs, Windows, macOS and GPU sandboxes.
 - [E2B](https://e2b.dev): A full Linux microVM per session, with pause, resume, snapshot and fork.
 - [Modal](https://modal.com): gVisor by default, with a full VM runtime in beta. Extensive GPU support, from T4 through B200.
 - [Cua](https://cua.ai): Sandboxes for Linux, macOS, Windows and Android. Cloud Windows 11 sandboxes are generally available.
+- [Fly Machines](https://fly.io/docs/machines/overview): Hardware-isolated Firecracker microVMs with a REST API, booting in under 300 ms on Fly's own metal.
 - [Vercel Sandbox](https://vercel.com/sandbox): Firecracker microVMs with a dedicated kernel. Stopping a session saves the filesystem, not running processes.
 - [Beam](https://beam.cloud): gVisor and runc isolation on an open-source (AGPL-3.0) runtime. GPUs attach with the same API.
 - [Sprites](https://sprites.dev): A persistent Firecracker microVM per agent with a durable Linux filesystem. Checkpoint and restore.
 - [Novita](https://novita.ai/sandbox): Firecracker microVMs, built for teams with compliance or cost needs. Works with the E2B SDK by changing two environment variables.
 - [Tensorlake](https://tensorlake.ai): Stateful microVMs with live migration between machines, scaling to 5 million sandboxes per project.
+- [Prime Intellect Sandboxes](https://primeintellect.ai/sandboxes): Isolated Linux microVMs, each with its own kernel, built to run thousands of concurrent environments for RL training.
 - [InstaBox](https://instabox.sh/): Full Linux VMs from InsForge. TypeScript SDK only.
 - [Blaxel](https://blaxel.ai): Sandboxes resume from standby in under 25 ms and scale to zero after a few seconds idle. Acquired by Baseten.
 - [CodeSandbox](https://codesandbox.io): VM snapshots from a long-running product. Now owned by Together.
@@ -58,8 +59,10 @@ Hosted, pay-as-you-go sandbox services built specifically for AI agents:
 - [Prized](https://prized.dev): Cloud boxes and sandboxes that pause, resume and fork, billed per second.
 - [getrollouts.dev](https://getrollouts.dev): E2B-compatible, so it uses E2B's SDKs. Swiss-hosted.
 - [LumiCage](https://lumicage.dev): E2B-compatible, with an MCP server.
+- [B3IQ](https://b3iq.org/platform/sandboxes): Isolated Linux microVMs with snapshots, forking, egress Vault secret injection, remote MCP, and TypeScript/Python SDKs.
 - [Baseten Sandboxes](https://docs.baseten.co): Stateful, pause/resumable microVMs built on Blaxel's technology after Baseten's acquisition of Blaxel.
 - [LangSmith Sandboxes](https://docs.langchain.com/langsmith/sandboxes): Snapshot-and-fork sandboxes tied to the LangSmith platform and Deep Agents SDK. Private preview.
+- [Perplexity Sandbox API](https://docs.perplexity.ai/docs/agent-api/tools/sandbox): An isolated container tool inside Perplexity's Agent API, with no access to raw API keys or secrets.
 - [Bunny Sandbox](https://bunny.net/magic-containers/sandbox): Disposable gVisor sandboxes from Bunny's Magic Containers, with an agent pre-installed.
 
 ## App platforms with sandboxes
@@ -69,6 +72,7 @@ General-purpose app and deployment platforms that have added sandbox features fo
 - [Cloudflare Sandboxes](https://developers.cloudflare.com/sandbox/): Each sandbox runs in its own VM, built on Cloudflare Containers. Controlled from a Durable Object.
 - [Render Sandboxes](https://render.com/sandboxes): Firecracker microVMs that can run Docker. Public beta.
 - [Railway Sandboxes](https://railway.com/sandboxes): Isolated Linux VMs that can join your project's private network to reach its databases.
+- [Ona](https://ona.com): Formerly Gitpod. Runs a team of coding agents in ephemeral sandboxed environments, editable from an embedded VS Code.
 - [Deno Sandbox](https://deno.com/sandbox): Firecracker microVMs on Deno Deploy, which is being sunset in April 2027.
 - [Namespace](https://namespace.so/compute/sandbox): Linux devboxes expose /dev/kvm for nested virtualization. macOS on Apple Silicon, and Windows in early access.
 - [Archil](https://archil.com): Durable shared disks for agents, with sandboxes that run against them.
@@ -115,7 +119,6 @@ Long-lived virtual machines that stick around between sessions:
 
 Isolated, agent-controllable browser sessions, for web automation and testing rather than general code execution:
 
-- [B3IQ Browsers](https://b3iq.org/platform/browsers): Managed headless cloud browsers for AI agents with scrape, map, crawl, and interactive actions over SDK, CLI, and remote MCP.
 - [Browserbase](https://browserbase.com): The broadest feature set among dedicated cloud-browser vendors, with session recording and stealth tooling.
 - [Steel](https://steel.dev): Managed cloud browsers that also ship as the open-source Steel Browser, so you can self-host the same stack later.
 - [Hyperbrowser](https://www.hyperbrowser.ai): Cloud browser sessions billed from a single credit balance shared across its other products.
@@ -124,6 +127,7 @@ Isolated, agent-controllable browser sessions, for web automation and testing ra
 - [Firecrawl Browser Sandbox](https://docs.firecrawl.dev/features/browser): An isolated, fully managed container per agent session, pre-loaded with Playwright.
 - [Telnyx Agent Browser](https://telnyx.com/products/agent-browser): Each session is an isolated Kubernetes pod behind a fail-closed egress proxy with a per-session domain allowlist.
 - [Cloudflare Kitesurf](https://blog.cloudflare.com/kitesurf/): A stateless agent-first browser that runs entirely in V8 isolates on Cloudflare Workers.
+- [B3IQ Browsers](https://b3iq.org/platform/browsers): Managed headless cloud browsers for AI agents with scrape, map, crawl, and interactive actions over SDK, CLI, and remote MCP.
 
 ## Mobile OS sandboxes
 
@@ -141,6 +145,7 @@ Cloud Android and iOS devices or simulators that agents can read and control:
 
 Open-source sandbox platforms you run and operate yourself:
 
+- [Coder](https://coder.com): Self-hosted cloud dev environments and coding agents, with the agent loop running in your own control plane rather than a vendor's cloud.
 - [OpenSandbox](https://open-sandbox.ai): Alibaba's platform, with SDKs for Python, Java, TypeScript, C# and Go.
 - [Kubernetes Agent Sandbox](https://agent-sandbox.sigs.k8s.io): A SIG project you self-host, not a hosted service.
 - [Tencent CubeSandbox](https://cubesandbox.com): Compatible with the E2B SDK, with sandboxes created in under 60 ms.
