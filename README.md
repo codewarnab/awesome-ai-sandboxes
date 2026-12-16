@@ -14,6 +14,8 @@ A curated list of sandboxes for running AI agents and AI-generated code in isola
   
 ## Managed sandbox platforms
 
+Hosted, pay-as-you-go sandbox services built specifically for AI agents:
+
 - [Daytona](https://daytona.io): Linux containers by default, plus Linux VMs, Windows, macOS and GPU sandboxes.
 - [E2B](https://e2b.dev): A full Linux microVM per session, with pause, resume, snapshot and fork.
 - [Modal](https://modal.com): gVisor by default, with a full VM runtime in beta. Extensive GPU support, from T4 through B200.
@@ -56,6 +58,8 @@ A curated list of sandboxes for running AI agents and AI-generated code in isola
 
 ## App platforms with sandboxes
 
+General-purpose app and deployment platforms that have added sandbox features for agents:
+
 - [Cloudflare Sandboxes](https://developers.cloudflare.com/sandbox/): Each sandbox runs in its own VM, built on Cloudflare Containers. Controlled from a Durable Object.
 - [Render Sandboxes](https://render.com/sandboxes): Firecracker microVMs that can run Docker. Public beta.
 - [Railway Sandboxes](https://railway.com/sandboxes): Isolated Linux VMs that can join your project's private network to reach its databases.
@@ -74,6 +78,8 @@ A curated list of sandboxes for running AI agents and AI-generated code in isola
 
 ## Hyperscalers
 
+Sandbox offerings from the major cloud providers:
+
 - [AWS Bedrock AgentCore Code Interpreter](https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-bedrock-agentcore-code-interpreter/): A dedicated sandbox per execution, tied to AgentCore Runtime.
 - [AWS Lambda MicroVMs](https://aws.amazon.com/blogs/aws/run-isolated-sandboxes-with-full-lifecycle-control-aws-lambda-introduces-microvms/): Firecracker, one VM per session for up to 8 hours, with suspend and resume that keeps memory and processes.
 - [Google GKE Agent Sandbox](https://docs.cloud.google.com/kubernetes-engine/docs/concepts/machine-learning/agent-sandbox): gVisor or Kata Containers for stateful single-replica workloads.
@@ -82,6 +88,8 @@ A curated list of sandboxes for running AI agents and AI-generated code in isola
 - [Windows 365 for Agents](https://techcommunity.microsoft.com/t5/windows-it-pro-blog/windows-365-for-agents-now-in-public-preview-run-ai-agents/ba-p/4513479): Managed Cloud PCs for agents. US-only public preview.
 
 ## Persistent VMs for agents
+
+Long-lived virtual machines that stick around between sessions:
 
 - [Boat](https://boat.dev): Persistent Ubuntu VMs, formerly Box by Ascii. Python and TypeScript SDKs.
 - [OpenComputer](https://opencomputer.dev): Persistent cloud VMs with TypeScript and Python SDKs.
@@ -92,6 +100,8 @@ A curated list of sandboxes for running AI agents and AI-generated code in isola
 
 ## Mobile OS sandboxes
 
+Cloud Android and iOS devices or simulators that agents can read and control:
+
 - [Mobilebox](https://dev.to/mobilebox/what-is-a-mobile-sandbox-for-ai-agents-2ab3): Cloud Android phones and iPhones that agents read and control over a REST API or MCP server.
 - [Limrun](https://lim.run): Cloud sandboxes with remote Xcode plus iOS and Android simulators, for coding agents that build and iterate on mobile apps.
 - [Mobilerun](https://mobilerun.ai): Open-source framework for controlling Android and iOS devices with LLM agents. Also offered as a hosted cloud version.
@@ -101,6 +111,8 @@ A curated list of sandboxes for running AI agents and AI-generated code in isola
 - [Google Developer Device Platform](https://cloud.google.com/products/developer-device-platform): On-demand access to real physical Android devices and virtual emulators, pay-per-minute, with an agent skill for Claude Code, Antigravity and ChatGPT.
 
 ## Self-hosted
+
+Open-source sandbox platforms you run and operate yourself:
 
 - [OpenSandbox](https://open-sandbox.ai): Alibaba's platform, with SDKs for Python, Java, TypeScript, C# and Go.
 - [Kubernetes Agent Sandbox](https://agent-sandbox.sigs.k8s.io): A SIG project you self-host, not a hosted service.
@@ -113,6 +125,8 @@ A curated list of sandboxes for running AI agents and AI-generated code in isola
 - [PillDrops](https://pilldrops.com): Self-hostable KVM microVM code-execution API.
 
 ## Local-first
+
+Lightweight sandbox runtimes that run directly on your own machine:
 
 - [microsandbox](https://microsandbox.dev): Apache-2.0 local microVM runtime with SDKs. Documents Linux, macOS and Windows hosts and needs no long-running server.
 - [BoxLite](https://boxlite-ai.github.io/website): An embeddable micro-VM runtime with no daemon and no root, running on macOS and Linux.
