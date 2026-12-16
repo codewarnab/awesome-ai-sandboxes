@@ -8,6 +8,7 @@ A curated list of sandboxes for running AI agents and AI-generated code in isola
 - [App platforms with sandboxes](#app-platforms-with-sandboxes)
 - [Hyperscalers](#hyperscalers)
 - [Persistent VMs for agents](#persistent-vms-for-agents)
+- [Mobile OS sandboxes](#mobile-os-sandboxes)
 - [Self-hosted](#self-hosted)
 - [Local-first](#local-first)
   
@@ -88,6 +89,16 @@ A curated list of sandboxes for running AI agents and AI-generated code in isola
 - [Heaven](https://heaven.dev): One persistent Linux VM per agent, driven by CLI, API, SSH or MCP.
 - [exe.dev](https://exe.dev): Cloud Hypervisor VMs that take about two seconds to create. Driven over SSH or HTTPS.
 - [machine0](https://machine0.io): Persistent CPU and GPU VMs driven from a CLI, MCP or OpenAPI.
+
+## Mobile OS sandboxes
+
+- [Mobilebox](https://dev.to/mobilebox/what-is-a-mobile-sandbox-for-ai-agents-2ab3): Cloud Android phones and iPhones that agents read and control over a REST API or MCP server.
+- [Limrun](https://www.ycombinator.com/companies/limrun): Cloud sandboxes with remote Xcode plus iOS and Android simulators, for coding agents that build and iterate on mobile apps.
+- [Mobilerun](https://github.com/droidrun/mobilerun): Open-source framework for controlling Android and iOS devices with LLM agents. Also offered as a hosted cloud version.
+- [GBOX](https://github.com/babelcloud/gbox): Agent-operable Android environments for app development, testing and mobile automation.
+- [Argent Cloud](https://argent.swmansion.com/cloud/): Dedicated Apple hardware with ready-to-use iOS simulators for agents, from Software Mansion's open-source Argent toolkit.
+- [Alibaba Cloud Phone (AgentBay)](https://www.alibabacloud.com/help/ecp/what-is-cloud-phone-mobile-use-agent): Remote Android instances with an agent layer (MobileClaw) running each task in its own isolated cloud container.
+- [Google Developer Device Platform](https://cloud.google.com/products/developer-device-platform): On-demand access to real physical Android devices and virtual emulators, pay-per-minute, with an agent skill for Claude Code, Antigravity and ChatGPT.
 
 ## Self-hosted
 
