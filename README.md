@@ -18,6 +18,7 @@ A curated list of sandboxes for running AI agents and AI-generated code in isola
 
 Hosted, pay-as-you-go sandbox services built specifically for AI agents:
 
+- [B3IQ](https://b3iq.org/platform/sandboxes): Isolated Linux microVMs with snapshots, forking, egress Vault secret injection, remote MCP, and TypeScript/Python SDKs.
 - [Daytona](https://daytona.io): Linux containers by default, plus Linux VMs, Windows, macOS and GPU sandboxes.
 - [E2B](https://e2b.dev): A full Linux microVM per session, with pause, resume, snapshot and fork.
 - [Modal](https://modal.com): gVisor by default, with a full VM runtime in beta. Extensive GPU support, from T4 through B200.
@@ -114,6 +115,7 @@ Long-lived virtual machines that stick around between sessions:
 
 Isolated, agent-controllable browser sessions, for web automation and testing rather than general code execution:
 
+- [B3IQ Browsers](https://b3iq.org/platform/browsers): Managed headless cloud browsers for AI agents with scrape, map, crawl, and interactive actions over SDK, CLI, and remote MCP.
 - [Browserbase](https://browserbase.com): The broadest feature set among dedicated cloud-browser vendors, with session recording and stealth tooling.
 - [Steel](https://steel.dev): Managed cloud browsers that also ship as the open-source Steel Browser, so you can self-host the same stack later.
 - [Hyperbrowser](https://www.hyperbrowser.ai): Cloud browser sessions billed from a single credit balance shared across its other products.
