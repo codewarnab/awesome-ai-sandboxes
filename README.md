@@ -125,3 +125,4 @@ A curated list of sandboxes for running AI agents and AI-generated code in isola
 - [Mudroom](https://github.com/Kernel-Hunter/mudroom): Micro-VM on Mac, containers on Linux and Windows.
 - [bashkit4j](https://github.com/tersePrompts/bashkit4j): Sandboxed bash in the JVM, with no real processes or host access.
 - [kosa8](https://kosa8.com): Local microVMs on macOS, Linux and Windows, or kosa8 Cloud.
+- [VibeBox](https://vibebox.robcholz.com/): Per-project Linux microVM for coding agents on Apple Silicon Macs, with allowlisted mounts.
