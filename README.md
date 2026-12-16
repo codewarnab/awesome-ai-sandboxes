@@ -166,3 +166,4 @@ Lightweight sandbox runtimes that run directly on your own machine:
 - [bashkit4j](https://github.com/tersePrompts/bashkit4j): Sandboxed bash in the JVM, with no real processes or host access.
 - [kosa8](https://kosa8.com): Local microVMs on macOS, Linux and Windows, or kosa8 Cloud.
 - [VibeBox](https://vibebox.robcholz.com/): Per-project Linux microVM for coding agents on Apple Silicon Macs, with allowlisted mounts.
+- [VibeKit](https://vibekit.sh): Runs Claude Code, Codex or Gemini in isolated Docker containers, with sensitive data redaction and observability built in. Works fully offline.
