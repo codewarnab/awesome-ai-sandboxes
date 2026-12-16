@@ -14,7 +14,7 @@ A curated list of sandboxes for running AI agents and AI-generated code in isola
   
 ## Managed sandbox platforms
 
-Hosted, pay-as-you-go sandbox services built specifically for running AI agents and AI-generated code:
+Hosted, pay-as-you-go sandbox services built specifically for AI agents:
 
 - [Daytona](https://daytona.io): Linux containers by default, plus Linux VMs, Windows, macOS and GPU sandboxes.
 - [E2B](https://e2b.dev): A full Linux microVM per session, with pause, resume, snapshot and fork.
@@ -58,7 +58,7 @@ Hosted, pay-as-you-go sandbox services built specifically for running AI agents 
 
 ## App platforms with sandboxes
 
-General-purpose app and deployment platforms that have added sandbox features for agents on top of their existing infrastructure:
+General-purpose app and deployment platforms that have added sandbox features for agents:
 
 - [Cloudflare Sandboxes](https://developers.cloudflare.com/sandbox/): Each sandbox runs in its own VM, built on Cloudflare Containers. Controlled from a Durable Object.
 - [Render Sandboxes](https://render.com/sandboxes): Firecracker microVMs that can run Docker. Public beta.
@@ -78,7 +78,7 @@ General-purpose app and deployment platforms that have added sandbox features fo
 
 ## Hyperscalers
 
-Sandbox offerings from the major cloud providers, usually tied into their broader compute and AI ecosystems:
+Sandbox offerings from the major cloud providers:
 
 - [AWS Bedrock AgentCore Code Interpreter](https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-bedrock-agentcore-code-interpreter/): A dedicated sandbox per execution, tied to AgentCore Runtime.
 - [AWS Lambda MicroVMs](https://aws.amazon.com/blogs/aws/run-isolated-sandboxes-with-full-lifecycle-control-aws-lambda-introduces-microvms/): Firecracker, one VM per session for up to 8 hours, with suspend and resume that keeps memory and processes.
@@ -89,7 +89,7 @@ Sandbox offerings from the major cloud providers, usually tied into their broade
 
 ## Persistent VMs for agents
 
-Long-lived virtual machines that stick around between sessions, rather than disposable, short-lived sandboxes:
+Long-lived virtual machines that stick around between sessions:
 
 - [Boat](https://boat.dev): Persistent Ubuntu VMs, formerly Box by Ascii. Python and TypeScript SDKs.
 - [OpenComputer](https://opencomputer.dev): Persistent cloud VMs with TypeScript and Python SDKs.
@@ -100,7 +100,7 @@ Long-lived virtual machines that stick around between sessions, rather than disp
 
 ## Mobile OS sandboxes
 
-Cloud Android and iOS devices or simulators that agents can read and control, for building and testing mobile apps:
+Cloud Android and iOS devices or simulators that agents can read and control:
 
 - [Mobilebox](https://dev.to/mobilebox/what-is-a-mobile-sandbox-for-ai-agents-2ab3): Cloud Android phones and iPhones that agents read and control over a REST API or MCP server.
 - [Limrun](https://lim.run): Cloud sandboxes with remote Xcode plus iOS and Android simulators, for coding agents that build and iterate on mobile apps.
@@ -112,7 +112,7 @@ Cloud Android and iOS devices or simulators that agents can read and control, fo
 
 ## Self-hosted
 
-Open-source sandbox platforms you run and operate yourself, rather than a hosted service:
+Open-source sandbox platforms you run and operate yourself:
 
 - [OpenSandbox](https://open-sandbox.ai): Alibaba's platform, with SDKs for Python, Java, TypeScript, C# and Go.
 - [Kubernetes Agent Sandbox](https://agent-sandbox.sigs.k8s.io): A SIG project you self-host, not a hosted service.
@@ -126,7 +126,7 @@ Open-source sandbox platforms you run and operate yourself, rather than a hosted
 
 ## Local-first
 
-Lightweight sandbox runtimes that run directly on your own machine, with no cloud dependency:
+Lightweight sandbox runtimes that run directly on your own machine:
 
 - [microsandbox](https://microsandbox.dev): Apache-2.0 local microVM runtime with SDKs. Documents Linux, macOS and Windows hosts and needs no long-running server.
 - [BoxLite](https://boxlite-ai.github.io/website): An embeddable micro-VM runtime with no daemon and no root, running on macOS and Linux.
