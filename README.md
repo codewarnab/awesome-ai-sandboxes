@@ -157,7 +157,8 @@ Lightweight sandbox runtimes that run directly on your own machine:
 - [microsandbox](https://microsandbox.dev): Apache-2.0 local microVM runtime with SDKs. Documents Linux, macOS and Windows hosts and needs no long-running server.
 - [BoxLite](https://boxlite-ai.github.io/website): An embeddable micro-VM runtime with no daemon and no root, running on macOS and Linux.
 - [Docker Sandboxes](https://docs.docker.com/ai/sandboxes-api/install/): Experimental JavaScript and TypeScript SDK. Cloud Sandboxes run the same microVM on Docker-managed compute.
-- [Celesto](https://celesto.ai): KVM-backed microVMs, using Firecracker on Linux and QEMU on macOS. Free and open source. Formerly called SmolVM, not to be confused with the unrelated smolmachines.com project of the same former name.
+- [Celesto](https://celesto.ai): KVM-backed microVMs, using Firecracker on Linux and QEMU on macOS. Free and open source. Formerly called SmolVM, not to be confused with the unrelated smol machines project below.
+- [SmolVM (smol machines)](https://smolmachines.com): Unrelated to Celesto's former SmolVM, despite the shared name. Open-source microVM engine, plus a hosted smol cloud.
 - [Minimal](https://minimal.dev): Declarative libkrun microVM sandboxes for coding agents, on Linux and macOS. Command: `min`.
 - [kumoba](https://docs.rs/crate/kumoba): Local libkrun microVMs, also a Rust crate.
 - [brood-box](https://github.com/stacklok/brood-box): A CLI that runs coding agents in libkrun microVMs.
