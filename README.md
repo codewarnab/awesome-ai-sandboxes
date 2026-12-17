@@ -93,7 +93,7 @@ Sandboxes that isolate with WebAssembly or a JS engine's isolate primitive, rath
 
 - [Cloudflare Dynamic Workers](https://developers.cloudflare.com/dynamic-workers): Runs AI-generated code in V8 isolates, the same primitive behind Cloudflare Workers. Millisecond startup, discarded after each execution.
 - [unkernel](https://github.com/pithings/unkernel): A real Linux kernel compiled to WebAssembly. The unkernel-sandbox project wraps it in an OpenSandbox-compatible API for agents, with sub-200ms cold starts.
-- [Wassette](https://microsoft.github.io/wassette): Microsoft's runtime for MCP tools compiled to WebAssembly Components, running on Wasmtime with less overhead than a container.
+- [Wassette](https://github.com/microsoft/wassette): Microsoft's runtime for MCP tools compiled to WebAssembly Components, running on Wasmtime with less overhead than a container.
 
 ## Hyperscalers
 
