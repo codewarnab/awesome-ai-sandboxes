@@ -127,6 +127,7 @@ Cloud Android and iOS devices or simulators that agents can read and control:
 - [Argent Cloud](https://argent.swmansion.com/cloud/): Dedicated Apple hardware with ready-to-use iOS simulators for agents, from Software Mansion's open-source Argent toolkit.
 - [Alibaba Cloud Phone (AgentBay)](https://www.alibabacloud.com/help/ecp/what-is-cloud-phone-mobile-use-agent): Remote Android instances with an agent layer (MobileClaw) running each task in its own isolated cloud container.
 - [Google Developer Device Platform](https://cloud.google.com/products/developer-device-platform): On-demand access to real physical Android devices and virtual emulators, pay-per-minute, with an agent skill for Claude Code, Antigravity and ChatGPT.
+- [TestMu Embody](https://www.testmuai.com/embody/): Real iPhones and Android phones, iOS simulators and Android emulators, plus macOS and Linux desktops, that agents control through one hosted MCP server.
 
 ## Browser-use sandboxes
 
