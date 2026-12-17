@@ -81,7 +81,7 @@ General-purpose app and deployment platforms that have added sandbox features fo
 - [Telnyx GPU Sandbox](https://telnyx.com/products/gpu-sandbox): Rents a whole GPU node for a container image, billed per second. Invite-only preview.
 - [Buddy Sandboxes](https://buddy.works/docs/sandboxes): From the Buddy.works CI platform, with a TypeScript SDK and MCP server.
 - [Together Code Sandbox](https://docs.together.ai/docs/together-code-sandbox): Successor SDK to CodeSandbox, which Together owns.
-- [Depot Sandboxes](https://depot.dev/docs/api/sandbox-sdk-reference): Linux-only sandboxes on Depot's CI compute. Private beta.
+- [Depot Sandboxes](https://depot.dev/products/sandboxes): Linux microVMs on x86-64 or ARM64 that can run Docker, on the same compute as Depot CI. Node.js SDK.
 - [RWX Sandboxes](https://www.rwx.com/docs/sandboxes): Sandboxes that share config and caching with your CI pipelines. CLI only.
 - [DigitalOcean Managed Agents](https://docs.digitalocean.com/products/managed-agents/): One microVM per agent, with a coding sandbox and Chromium. Public preview.
 - [DigitalOcean MicroVMs](https://docs.digitalocean.com/products/microvms/how-to/run-commands/): Isolated VMs that pause when idle and resume where they left off. Public preview.
