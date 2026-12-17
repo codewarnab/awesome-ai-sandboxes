@@ -7,11 +7,11 @@ A curated list of sandboxes for running AI agents and AI-generated code in isola
 - [Managed sandbox platforms](#managed-sandbox-platforms)
 - [App platforms with sandboxes](#app-platforms-with-sandboxes)
 - [WASM and isolate sandboxes](#wasm-and-isolate-sandboxes)
-- [Hyperscalers](#hyperscalers)
 - [Persistent VMs for agents](#persistent-vms-for-agents)
 - [Desktop and computer-use sandboxes](#desktop-and-computer-use-sandboxes)
 - [Mobile OS sandboxes](#mobile-os-sandboxes)
 - [Browser-use sandboxes](#browser-use-sandboxes)
+- [Hyperscalers](#hyperscalers)
 - [Self-hosted](#self-hosted)
 - [Local-first](#local-first)
   
@@ -95,17 +95,6 @@ Sandboxes that isolate with WebAssembly or a JS engine's isolate primitive, rath
 - [unkernel](https://github.com/pithings/unkernel): A real Linux kernel compiled to WebAssembly. The unkernel-sandbox project wraps it in an OpenSandbox-compatible API for agents, with sub-200ms cold starts.
 - [Wassette](https://github.com/microsoft/wassette): Microsoft's runtime for MCP tools compiled to WebAssembly Components, running on Wasmtime with less overhead than a container.
 
-## Hyperscalers
-
-Sandbox offerings from the major cloud providers:
-
-- [AWS Bedrock AgentCore Code Interpreter](https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-bedrock-agentcore-code-interpreter/): A dedicated sandbox per execution, tied to AgentCore Runtime.
-- [AWS Lambda MicroVMs](https://aws.amazon.com/blogs/aws/run-isolated-sandboxes-with-full-lifecycle-control-aws-lambda-introduces-microvms/): Firecracker, one VM per session for up to 8 hours, with suspend and resume that keeps memory and processes.
-- [Google GKE Agent Sandbox](https://docs.cloud.google.com/kubernetes-engine/docs/concepts/machine-learning/agent-sandbox): gVisor or Kata Containers for stateful single-replica workloads.
-- [Google Cloud Run sandboxes](https://cloud.google.com/blog/topics/developers-practitioners/google-cloud-run-sandboxes-are-in-public-preview): Lightweight isolation inside a Cloud Run instance. Public preview.
-- [Azure Container Apps dynamic sessions](https://learn.microsoft.com/en-us/azure/container-apps/sessions): Hyper-V boundaries, offered since 2024.
-- [Windows 365 for Agents](https://techcommunity.microsoft.com/t5/windows-it-pro-blog/windows-365-for-agents-now-in-public-preview-run-ai-agents/ba-p/4513479): Managed Cloud PCs for agents. US-only public preview.
-
 ## Persistent VMs for agents
 
 Long-lived virtual machines that stick around between sessions:
@@ -152,6 +141,17 @@ Isolated, agent-controllable browser sessions, for web automation and testing ra
 - [Telnyx Agent Browser](https://telnyx.com/products/agent-browser): Each session is an isolated Kubernetes pod behind a fail-closed egress proxy with a per-session domain allowlist.
 - [Cloudflare Kitesurf](https://blog.cloudflare.com/kitesurf/): A stateless agent-first browser that runs entirely in V8 isolates on Cloudflare Workers.
 - [B3IQ Browsers](https://b3iq.org/platform/browsers): Managed headless cloud browsers for AI agents with scrape, map, crawl, and interactive actions over SDK, CLI, and remote MCP.
+
+## Hyperscalers
+
+Sandbox offerings from the major cloud providers:
+
+- [AWS Bedrock AgentCore Code Interpreter](https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-bedrock-agentcore-code-interpreter/): A dedicated sandbox per execution, tied to AgentCore Runtime.
+- [AWS Lambda MicroVMs](https://aws.amazon.com/blogs/aws/run-isolated-sandboxes-with-full-lifecycle-control-aws-lambda-introduces-microvms/): Firecracker, one VM per session for up to 8 hours, with suspend and resume that keeps memory and processes.
+- [Google GKE Agent Sandbox](https://docs.cloud.google.com/kubernetes-engine/docs/concepts/machine-learning/agent-sandbox): gVisor or Kata Containers for stateful single-replica workloads.
+- [Google Cloud Run sandboxes](https://cloud.google.com/blog/topics/developers-practitioners/google-cloud-run-sandboxes-are-in-public-preview): Lightweight isolation inside a Cloud Run instance. Public preview.
+- [Azure Container Apps dynamic sessions](https://learn.microsoft.com/en-us/azure/container-apps/sessions): Hyper-V boundaries, offered since 2024.
+- [Windows 365 for Agents](https://techcommunity.microsoft.com/t5/windows-it-pro-blog/windows-365-for-agents-now-in-public-preview-run-ai-agents/ba-p/4513479): Managed Cloud PCs for agents. US-only public preview.
 
 ## Self-hosted
 
