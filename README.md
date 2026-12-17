@@ -93,6 +93,7 @@ Sandboxes that isolate with WebAssembly or a JS engine's isolate primitive, rath
 
 - [Cloudflare Dynamic Workers](https://developers.cloudflare.com/dynamic-workers): Runs AI-generated code in V8 isolates, the same primitive behind Cloudflare Workers. Millisecond startup, discarded after each execution.
 - [unkernel](https://github.com/pithings/unkernel): A real Linux kernel compiled to WebAssembly. The unkernel-sandbox project wraps it in an OpenSandbox-compatible API for agents, with sub-200ms cold starts.
+- [Wassette](https://github.com/microsoft/wassette): Microsoft's runtime for MCP tools compiled to WebAssembly Components, running on Wasmtime with less overhead than a container.
 
 ## Hyperscalers
 
@@ -147,8 +148,10 @@ Cloud Android and iOS devices or simulators that agents can read and control:
 Open-source sandbox platforms you run and operate yourself:
 
 - [Coder](https://coder.com): Self-hosted cloud dev environments and coding agents, with the agent loop running in your own control plane rather than a vendor's cloud.
+- [llm-sandbox](https://github.com/vndee/llm-sandbox): A Python library for running LLM-generated code in Docker, Podman or Kubernetes, with an MCP server mode. Over 100k downloads.
 - [OpenSandbox](https://open-sandbox.ai): Alibaba's platform, with SDKs for Python, Java, TypeScript, C# and Go.
 - [Kubernetes Agent Sandbox](https://agent-sandbox.sigs.k8s.io): A SIG project you self-host, not a hosted service.
+- [Arrakis](https://github.com/abshkbh/arrakis): Cloud Hypervisor microVMs with a REST API, Python SDK and MCP server, plus snapshot and restore and VNC access for computer use.
 - [Tencent CubeSandbox](https://cubesandbox.com): Compatible with the E2B SDK, with sandboxes created in under 60 ms.
 - [CubePod](https://cubepod.dev): Kubernetes-native microVMs, E2B-compatible.
 - [boxfork](https://boxfork.dev): Open-source service on gVisor, not a VM. Runs on your own Linux machine, with fork and GPU support.
