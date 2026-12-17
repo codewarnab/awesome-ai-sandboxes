@@ -7,10 +7,11 @@ A curated list of sandboxes for running AI agents and AI-generated code in isola
 - [Managed sandbox platforms](#managed-sandbox-platforms)
 - [App platforms with sandboxes](#app-platforms-with-sandboxes)
 - [WASM and isolate sandboxes](#wasm-and-isolate-sandboxes)
-- [Hyperscalers](#hyperscalers)
 - [Persistent VMs for agents](#persistent-vms-for-agents)
-- [Browser-use sandboxes](#browser-use-sandboxes)
+- [Desktop and computer-use sandboxes](#desktop-and-computer-use-sandboxes)
 - [Mobile OS sandboxes](#mobile-os-sandboxes)
+- [Browser-use sandboxes](#browser-use-sandboxes)
+- [Hyperscalers](#hyperscalers)
 - [Self-hosted](#self-hosted)
 - [Local-first](#local-first)
   
@@ -18,13 +19,12 @@ A curated list of sandboxes for running AI agents and AI-generated code in isola
 
 Hosted, pay-as-you-go sandbox services built specifically for AI agents:
 
-- [Daytona](https://daytona.io): Linux containers by default, plus Linux VMs, Windows, macOS and GPU sandboxes.
-- [E2B](https://e2b.dev): A full Linux microVM per session, with pause, resume, snapshot and fork.
+- [Daytona](https://daytona.io): Linux containers by default, plus Linux VMs, Windows, macOS and GPU sandboxes. Also supports computer use.
+- [E2B](https://e2b.dev): A full Linux microVM per session, with pause, resume, snapshot and fork. A desktop sandbox template is also available for computer use.
 - [Modal](https://modal.com): gVisor by default, with a full VM runtime in beta. Extensive GPU support, from T4 through B200.
-- [Cua](https://cua.ai): Sandboxes for Linux, macOS, Windows and Android. Cloud Windows 11 sandboxes are generally available.
 - [Fly Machines](https://fly.io/docs/machines/overview): Hardware-isolated Firecracker microVMs with a REST API, booting in under 300 ms on Fly's own metal.
 - [Vercel Sandbox](https://vercel.com/sandbox): Firecracker microVMs with a dedicated kernel. Stopping a session saves the filesystem, not running processes.
-- [Beam](https://beam.cloud): gVisor and runc isolation on an open-source (AGPL-3.0) runtime. GPUs attach with the same API.
+- [Beam](https://beam.cloud): gVisor and runc isolation on an open-source (AGPL-3.0) runtime. GPUs attach with the same API, and persistent desktops support computer use.
 - [Sprites](https://sprites.dev): A persistent Firecracker microVM per agent with a durable Linux filesystem. Checkpoint and restore.
 - [Novita](https://novita.ai/sandbox): Firecracker microVMs, built for teams with compliance or cost needs. Works with the E2B SDK by changing two environment variables.
 - [Tensorlake](https://tensorlake.ai): Stateful microVMs with live migration between machines, scaling to 5 million sandboxes per project.
@@ -46,8 +46,8 @@ Hosted, pay-as-you-go sandbox services built specifically for AI agents:
 - [Morph](https://morph.so): Infinibranch snapshots, branches and restores whole environments in under 250 ms.
 - [Platinum](https://www.platinum.dev): Cloud Hypervisor microVM sandboxes, reachable through a remote MCP server.
 - [Briq](https://briq.cloud): Each service or sandbox on its own microVM, driven through a hosted MCP server and CLI.
-- [Lizard Sandboxes](https://lizard.build/docs/sandboxes/): Firecracker microVMs with a desktop template an agent can drive.
-- [Miosa](https://miosa.ai): Firecracker microVM sandboxes plus desktop computers.
+- [Lizard Sandboxes](https://lizard.build/docs/sandboxes/): Firecracker microVMs, with a desktop template available for computer use.
+- [Miosa](https://miosa.ai): Firecracker microVM sandboxes, plus desktop computers for computer use.
 - [GravixLayer](https://gravixlayer.ai): Agent runtimes and templates with about 50 ms creates. SDK is alpha.
 - [InstaVM](https://instavm.io): Firecracker microVMs with a dedicated kernel per sandbox. Managed over SSH as a first-class interface.
 - [Leap0](https://leap0.dev): Enterprise cloud sandboxes with filesystem, git, process and desktop support.
@@ -95,17 +95,6 @@ Sandboxes that isolate with WebAssembly or a JS engine's isolate primitive, rath
 - [unkernel](https://github.com/pithings/unkernel): A real Linux kernel compiled to WebAssembly. The unkernel-sandbox project wraps it in an OpenSandbox-compatible API for agents, with sub-200ms cold starts.
 - [Wassette](https://github.com/microsoft/wassette): Microsoft's runtime for MCP tools compiled to WebAssembly Components, running on Wasmtime with less overhead than a container.
 
-## Hyperscalers
-
-Sandbox offerings from the major cloud providers:
-
-- [AWS Bedrock AgentCore Code Interpreter](https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-bedrock-agentcore-code-interpreter/): A dedicated sandbox per execution, tied to AgentCore Runtime.
-- [AWS Lambda MicroVMs](https://aws.amazon.com/blogs/aws/run-isolated-sandboxes-with-full-lifecycle-control-aws-lambda-introduces-microvms/): Firecracker, one VM per session for up to 8 hours, with suspend and resume that keeps memory and processes.
-- [Google GKE Agent Sandbox](https://docs.cloud.google.com/kubernetes-engine/docs/concepts/machine-learning/agent-sandbox): gVisor or Kata Containers for stateful single-replica workloads.
-- [Google Cloud Run sandboxes](https://cloud.google.com/blog/topics/developers-practitioners/google-cloud-run-sandboxes-are-in-public-preview): Lightweight isolation inside a Cloud Run instance. Public preview.
-- [Azure Container Apps dynamic sessions](https://learn.microsoft.com/en-us/azure/container-apps/sessions): Hyper-V boundaries, offered since 2024.
-- [Windows 365 for Agents](https://techcommunity.microsoft.com/t5/windows-it-pro-blog/windows-365-for-agents-now-in-public-preview-run-ai-agents/ba-p/4513479): Managed Cloud PCs for agents. US-only public preview.
-
 ## Persistent VMs for agents
 
 Long-lived virtual machines that stick around between sessions:
@@ -116,6 +105,28 @@ Long-lived virtual machines that stick around between sessions:
 - [Heaven](https://heaven.dev): One persistent Linux VM per agent, driven by CLI, API, SSH or MCP.
 - [exe.dev](https://exe.dev): Cloud Hypervisor VMs that take about two seconds to create. Driven over SSH or HTTPS.
 - [machine0](https://machine0.io): Persistent CPU and GPU VMs driven from a CLI, MCP or OpenAPI.
+
+## Desktop and computer-use sandboxes
+
+Full GUI virtual desktops that an agent drives with screenshots and clicks, rather than a terminal:
+
+- [Cua](https://cua.ai): Sandboxes for Linux, macOS, Windows and Android. Cloud Windows 11 sandboxes are generally available.
+- [Orgo](https://orgo.ai): Full Linux or Windows desktop VMs ready in under 500 ms, reachable over API, SDK, CLI, MCP, SSH or VNC.
+- [Simular](https://www.simular.ai): A cloud computer shared by existing coding agents (Claude Code, Codex, Cursor, ChatGPT) over one remote MCP server.
+- [Cyberdesk](https://cyberdesk.io): Open-source virtual desktops on KubeVirt, self-hostable on any Kubernetes cluster.
+- [Computer Use Cloud](https://computeruse.run): A managed Linux desktop and browser in one sandbox, with a Python SDK and model-agnostic agent support.
+
+## Mobile OS sandboxes
+
+Cloud Android and iOS devices or simulators that agents can read and control:
+
+- [Mobilebox](https://mobilebox.dev/): Cloud Android phones and iPhones that agents read and control over a REST API or MCP server.
+- [Limrun](https://lim.run): Cloud sandboxes with remote Xcode plus iOS and Android simulators, for coding agents that build and iterate on mobile apps.
+- [Mobilerun](https://mobilerun.ai): Open-source framework for controlling Android and iOS devices with LLM agents. Also offered as a hosted cloud version.
+- [GBOX](https://gbox.ai): Agent-operable Android environments for app development, testing and mobile automation.
+- [Argent Cloud](https://argent.swmansion.com/cloud/): Dedicated Apple hardware with ready-to-use iOS simulators for agents, from Software Mansion's open-source Argent toolkit.
+- [Alibaba Cloud Phone (AgentBay)](https://www.alibabacloud.com/help/ecp/what-is-cloud-phone-mobile-use-agent): Remote Android instances with an agent layer (MobileClaw) running each task in its own isolated cloud container.
+- [Google Developer Device Platform](https://cloud.google.com/products/developer-device-platform): On-demand access to real physical Android devices and virtual emulators, pay-per-minute, with an agent skill for Claude Code, Antigravity and ChatGPT.
 
 ## Browser-use sandboxes
 
@@ -131,17 +142,16 @@ Isolated, agent-controllable browser sessions, for web automation and testing ra
 - [Cloudflare Kitesurf](https://blog.cloudflare.com/kitesurf/): A stateless agent-first browser that runs entirely in V8 isolates on Cloudflare Workers.
 - [B3IQ Browsers](https://b3iq.org/platform/browsers): Managed headless cloud browsers for AI agents with scrape, map, crawl, and interactive actions over SDK, CLI, and remote MCP.
 
-## Mobile OS sandboxes
+## Hyperscalers
 
-Cloud Android and iOS devices or simulators that agents can read and control:
+Sandbox offerings from the major cloud providers:
 
-- [Mobilebox](https://mobilebox.dev/): Cloud Android phones and iPhones that agents read and control over a REST API or MCP server.
-- [Limrun](https://lim.run): Cloud sandboxes with remote Xcode plus iOS and Android simulators, for coding agents that build and iterate on mobile apps.
-- [Mobilerun](https://mobilerun.ai): Open-source framework for controlling Android and iOS devices with LLM agents. Also offered as a hosted cloud version.
-- [GBOX](https://gbox.ai): Agent-operable Android environments for app development, testing and mobile automation.
-- [Argent Cloud](https://argent.swmansion.com/cloud/): Dedicated Apple hardware with ready-to-use iOS simulators for agents, from Software Mansion's open-source Argent toolkit.
-- [Alibaba Cloud Phone (AgentBay)](https://www.alibabacloud.com/help/ecp/what-is-cloud-phone-mobile-use-agent): Remote Android instances with an agent layer (MobileClaw) running each task in its own isolated cloud container.
-- [Google Developer Device Platform](https://cloud.google.com/products/developer-device-platform): On-demand access to real physical Android devices and virtual emulators, pay-per-minute, with an agent skill for Claude Code, Antigravity and ChatGPT.
+- [AWS Bedrock AgentCore Code Interpreter](https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-bedrock-agentcore-code-interpreter/): A dedicated sandbox per execution, tied to AgentCore Runtime.
+- [AWS Lambda MicroVMs](https://aws.amazon.com/blogs/aws/run-isolated-sandboxes-with-full-lifecycle-control-aws-lambda-introduces-microvms/): Firecracker, one VM per session for up to 8 hours, with suspend and resume that keeps memory and processes.
+- [Google GKE Agent Sandbox](https://docs.cloud.google.com/kubernetes-engine/docs/concepts/machine-learning/agent-sandbox): gVisor or Kata Containers for stateful single-replica workloads.
+- [Google Cloud Run sandboxes](https://cloud.google.com/blog/topics/developers-practitioners/google-cloud-run-sandboxes-are-in-public-preview): Lightweight isolation inside a Cloud Run instance. Public preview.
+- [Azure Container Apps dynamic sessions](https://learn.microsoft.com/en-us/azure/container-apps/sessions): Hyper-V boundaries, offered since 2024.
+- [Windows 365 for Agents](https://techcommunity.microsoft.com/t5/windows-it-pro-blog/windows-365-for-agents-now-in-public-preview-run-ai-agents/ba-p/4513479): Managed Cloud PCs for agents. US-only public preview.
 
 ## Self-hosted
 
