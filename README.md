@@ -9,9 +9,9 @@ A curated list of sandboxes for running AI agents and AI-generated code in isola
 - [WASM and isolate sandboxes](#wasm-and-isolate-sandboxes)
 - [Hyperscalers](#hyperscalers)
 - [Persistent VMs for agents](#persistent-vms-for-agents)
-- [Browser-use sandboxes](#browser-use-sandboxes)
 - [Desktop and computer-use sandboxes](#desktop-and-computer-use-sandboxes)
 - [Mobile OS sandboxes](#mobile-os-sandboxes)
+- [Browser-use sandboxes](#browser-use-sandboxes)
 - [Self-hosted](#self-hosted)
 - [Local-first](#local-first)
   
@@ -117,20 +117,6 @@ Long-lived virtual machines that stick around between sessions:
 - [exe.dev](https://exe.dev): Cloud Hypervisor VMs that take about two seconds to create. Driven over SSH or HTTPS.
 - [machine0](https://machine0.io): Persistent CPU and GPU VMs driven from a CLI, MCP or OpenAPI.
 
-## Browser-use sandboxes
-
-Isolated, agent-controllable browser sessions, for web automation and testing rather than general code execution:
-
-- [Browserbase](https://browserbase.com): The broadest feature set among dedicated cloud-browser vendors, with session recording and stealth tooling.
-- [Steel](https://steel.dev): Managed cloud browsers that also ship as the open-source Steel Browser, so you can self-host the same stack later.
-- [Hyperbrowser](https://www.hyperbrowser.ai): Cloud browser sessions billed from a single credit balance shared across its other products.
-- [Anchor Browser](https://anchorbrowser.io): Cloud browser sessions at one of the lower per-session rates in the category.
-- [Kernel](https://kernel.sh): Headless cloud browser sessions, billed only for active time.
-- [Firecrawl Browser Sandbox](https://docs.firecrawl.dev/features/browser): An isolated, fully managed container per agent session, pre-loaded with Playwright.
-- [Telnyx Agent Browser](https://telnyx.com/products/agent-browser): Each session is an isolated Kubernetes pod behind a fail-closed egress proxy with a per-session domain allowlist.
-- [Cloudflare Kitesurf](https://blog.cloudflare.com/kitesurf/): A stateless agent-first browser that runs entirely in V8 isolates on Cloudflare Workers.
-- [B3IQ Browsers](https://b3iq.org/platform/browsers): Managed headless cloud browsers for AI agents with scrape, map, crawl, and interactive actions over SDK, CLI, and remote MCP.
-
 ## Desktop and computer-use sandboxes
 
 Full GUI virtual desktops that an agent drives with screenshots and clicks, rather than a terminal:
@@ -152,6 +138,20 @@ Cloud Android and iOS devices or simulators that agents can read and control:
 - [Argent Cloud](https://argent.swmansion.com/cloud/): Dedicated Apple hardware with ready-to-use iOS simulators for agents, from Software Mansion's open-source Argent toolkit.
 - [Alibaba Cloud Phone (AgentBay)](https://www.alibabacloud.com/help/ecp/what-is-cloud-phone-mobile-use-agent): Remote Android instances with an agent layer (MobileClaw) running each task in its own isolated cloud container.
 - [Google Developer Device Platform](https://cloud.google.com/products/developer-device-platform): On-demand access to real physical Android devices and virtual emulators, pay-per-minute, with an agent skill for Claude Code, Antigravity and ChatGPT.
+
+## Browser-use sandboxes
+
+Isolated, agent-controllable browser sessions, for web automation and testing rather than general code execution:
+
+- [Browserbase](https://browserbase.com): The broadest feature set among dedicated cloud-browser vendors, with session recording and stealth tooling.
+- [Steel](https://steel.dev): Managed cloud browsers that also ship as the open-source Steel Browser, so you can self-host the same stack later.
+- [Hyperbrowser](https://www.hyperbrowser.ai): Cloud browser sessions billed from a single credit balance shared across its other products.
+- [Anchor Browser](https://anchorbrowser.io): Cloud browser sessions at one of the lower per-session rates in the category.
+- [Kernel](https://kernel.sh): Headless cloud browser sessions, billed only for active time.
+- [Firecrawl Browser Sandbox](https://docs.firecrawl.dev/features/browser): An isolated, fully managed container per agent session, pre-loaded with Playwright.
+- [Telnyx Agent Browser](https://telnyx.com/products/agent-browser): Each session is an isolated Kubernetes pod behind a fail-closed egress proxy with a per-session domain allowlist.
+- [Cloudflare Kitesurf](https://blog.cloudflare.com/kitesurf/): A stateless agent-first browser that runs entirely in V8 isolates on Cloudflare Workers.
+- [B3IQ Browsers](https://b3iq.org/platform/browsers): Managed headless cloud browsers for AI agents with scrape, map, crawl, and interactive actions over SDK, CLI, and remote MCP.
 
 ## Self-hosted
 
